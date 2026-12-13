@@ -1,0 +1,123 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 05:45:54,342 [    INFO] Validating 88 files
+2026-12-13 05:46:05,767 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:46:05,828 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:46:05,990 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:46:06,097 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:46:06,621 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:46:06,626 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:46:06,705 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:46:06,845 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:46:13,209 [    INFO] [1/88] mecp2_kd_animal_112_MeCP2 KD_112_112_05222025.nwb: 20 issues
+2026-12-13 05:46:13,279 [    INFO] [2/88] mecp2_kd_animal_114_MeCP2 KD_114_114_05212025.nwb: 20 issues
+2026-12-13 05:46:13,316 [    INFO] [3/88] mecp2_oe_animal_405_MeCP2 OE_405_405_06052025.nwb: 18 issues
+2026-12-13 05:46:13,701 [    INFO] [4/88] mecp2_kd_animal_114_MeCP2 KD_114_114_05222025.nwb: 20 issues
+2026-12-13 05:46:14,334 [    INFO] [5/88] mecp2_controls_animal_105_Mecp2 Controls_105_105_05022025.nwb: 20 issues
+2026-12-13 05:46:14,411 [    INFO] [6/88] mecp2_kd_animal_101_MeCP2 KD_101_101_03122025.nwb: 20 issues
+2026-12-13 05:46:14,529 [    INFO] [7/88] mecp2_kd_animal_silver_MeCP2 KD_silver_silver_09292024.nwb: 20 issues
+2026-12-13 05:46:17,226 [    INFO] [8/88] mecp2_kd_animal_20026_MeCP2 KD_20026_m20026_Day3_Session1_SponWithAirPuff.nwb: 18 issues
+2026-12-13 05:46:24,028 [    INFO] [9/88] mecp2_oe_animal_404_MeCP2 OE_404_404_06102025.nwb: 18 issues
+2026-12-13 05:46:24,440 [    INFO] [10/88] mecp2_controls_animal_101_Mecp2 Controls_101_101_04302025.nwb: 20 issues
+2026-12-13 05:46:24,644 [    INFO] [11/88] mecp2_kd_animal_11_MeCP2 KD_11_11_03272025.nwb: 20 issues
+2026-12-13 05:46:27,673 [    INFO] [12/88] mecp2_kd_animal_20030_MeCP2 KD_20030_m20030_Day1_Session1_SponWithAirPuff.nwb: 8 issues
+2026-12-13 05:46:28,109 [    INFO] [13/88] mecp2_oe_animal_01_MeCP2 OE_01_01_04112024.nwb: 18 issues
+2026-12-13 05:46:28,386 [    INFO] [14/88] mecp2_oe_animal_1_MeCP2 OE_1_01_04102024.nwb: 18 issues
+2026-12-13 05:46:28,816 [    INFO] [15/88] mecp2_kd_animal_silver_MeCP2 KD_silver_silver_09272024.nwb: 20 issues
+2026-12-13 05:46:29,262 [    INFO] [16/88] mecp2_kd_animal_114_MeCP2 KD_114_114_05232025.nwb: 20 issues
+2026-12-13 05:46:29,305 [    INFO] [17/88] mecp2_controls_animal_104_Mecp2 Controls_104_104_05012025.nwb: 20 issues
+2026-12-13 05:46:35,131 [    INFO] [18/88] mecp2_controls_animal_106_Mecp2 Controls_106_106_05072025.nwb: 20 issues
+2026-12-13 05:46:36,602 [    INFO] [19/88] mecp2_controls_animal_01_Mecp2 Controls_01_01_10252024.nwb: 19 issues
+2026-12-13 05:46:38,695 [    INFO] [20/88] mecp2_controls_animal_107_Mecp2 Controls_107_107_05092025.nwb: 20 issues
+2026-12-13 05:46:40,759 [    INFO] [21/88] mecp2_controls_animal_01_Mecp2 Controls_01_01_11122024.nwb: 19 issues
+2026-12-13 05:46:40,812 [    INFO] [22/88] mecp2_controls_animal_02_Mecp2 Controls_02_02_11122024.nwb: 19 issues
+2026-12-13 05:46:41,001 [    INFO] [23/88] mecp2_kd_animal_115_MeCP2 KD_115_115_05222025.nwb: 20 issues
+2026-12-13 05:46:41,133 [    INFO] [24/88] mecp2_kd_animal_112_MeCP2 KD_112_112_05252025.nwb: 20 issues
+2026-12-13 05:46:41,507 [    INFO] [25/88] mecp2_controls_animal_03_Mecp2 Controls_03_03_11112024.nwb: 20 issues
+2026-12-13 05:46:46,163 [    INFO] [26/88] mecp2_kd_animal_101_MeCP2 KD_101_101_03132025.nwb: 20 issues
+2026-12-13 05:46:46,926 [    INFO] [27/88] mecp2_oe_animal_404_MeCP2 OE_404_404_06082025.nwb: 18 issues
+2026-12-13 05:46:49,176 [    INFO] [28/88] mecp2_oe_animal_407_MeCP2 OE_407_407_05302025.nwb: 18 issues
+2026-12-13 05:46:50,675 [    INFO] [29/88] mecp2_controls_animal_105_Mecp2 Controls_105_105_05012025.nwb: 20 issues
+2026-12-13 05:46:53,212 [    INFO] [30/88] mecp2_kd_animal_102_MeCP2 KD_102_102_03122025.nwb: 20 issues
+2026-12-13 05:46:53,448 [    INFO] [31/88] mecp2_controls_animal_104_Mecp2 Controls_104_104_04302025.nwb: 20 issues
+2026-12-13 05:46:53,634 [    INFO] [32/88] mecp2_controls_animal_424_Mecp2 Controls_424_424_08262024.nwb: 20 issues
+2026-12-13 05:46:54,077 [    INFO] [33/88] mecp2_kd_animal_20026_MeCP2 KD_20026_m20026_Day2_Session2_SponWithAirPuff.nwb: 18 issues
+2026-12-13 05:46:54,618 [    INFO] [34/88] mecp2_controls_animal_22096_Mecp2 Controls_22096_m22096_Day2_Session1.nwb: 8 issues
+2026-12-13 05:46:57,504 [    INFO] [35/88] mecp2_kd_animal_113_MeCP2 KD_113_113_05212025.nwb: 20 issues
+2026-12-13 05:46:57,790 [    INFO] [36/88] mecp2_kd_animal_113_MeCP2 KD_113_113_05232025.nwb: 20 issues
+2026-12-13 05:46:58,374 [    INFO] [37/88] mecp2_controls_animal_22096_Mecp2 Controls_22096_m22096_Day1_Session1.nwb: 8 issues
+2026-12-13 05:47:01,058 [    INFO] [38/88] mecp2_controls_animal_106_Mecp2 Controls_106_106_05092025.nwb: 20 issues
+2026-12-13 05:47:05,285 [    INFO] [39/88] mecp2_controls_animal_03_Mecp2 Controls_03_03_10242024.nwb: 20 issues
+2026-12-13 05:47:05,289 [    INFO] [40/88] mecp2_kd_animal_12_MeCP2 KD_12_12_03192025.nwb: 20 issues
+2026-12-13 05:47:05,661 [    INFO] [41/88] mecp2_kd_animal_102_MeCP2 KD_102_102_03132025.nwb: 20 issues
+2026-12-13 05:47:06,346 [    INFO] [42/88] mecp2_controls_animal_103_Mecp2 Controls_103_103_04302025.nwb: 20 issues
+2026-12-13 05:47:09,159 [    INFO] [43/88] mecp2_kd_animal_114_MeCP2 KD_114_114_05252025.nwb: 20 issues
+2026-12-13 05:47:09,228 [    INFO] [44/88] mecp2_controls_animal_107_Mecp2 Controls_107_107_05072025.nwb: 20 issues
+2026-12-13 05:47:12,939 [    INFO] [45/88] mecp2_kd_animal_12_MeCP2 KD_12_12_03262025.nwb: 20 issues
+2026-12-13 05:47:13,069 [    INFO] [46/88] mecp2_oe_animal_406_MeCP2 OE_406_406_05292025.nwb: 18 issues
+2026-12-13 05:47:14,163 [    INFO] [47/88] mecp2_controls_animal_102_Mecp2 Controls_102_102_04302025.nwb: 20 issues
+2026-12-13 05:47:16,227 [    INFO] [48/88] mecp2_controls_animal_03_Mecp2 Controls_03_03_10252024.nwb: 20 issues
+2026-12-13 05:47:17,590 [    INFO] [49/88] mecp2_controls_animal_02_Mecp2 Controls_02_02_10252024.nwb: 19 issues
+2026-12-13 05:47:17,603 [    INFO] [50/88] mecp2_controls_animal_102_Mecp2 Controls_102_102_05012025.nwb: 20 issues
+2026-12-13 05:47:19,980 [    INFO] [51/88] mecp2_kd_animal_112_MeCP2 KD_112_112_05232025.nwb: 20 issues
+2026-12-13 05:47:20,821 [    INFO] [52/88] mecp2_kd_animal_101_MeCP2 KD_101_101_03112025.nwb: 20 issues
+2026-12-13 05:47:23,859 [    INFO] [53/88] mecp2_oe_animal_403_MeCP2 OE_403_403_06102025.nwb: 18 issues
+2026-12-13 05:47:24,430 [    INFO] [54/88] mecp2_controls_animal_106_Mecp2 Controls_106_106_05112025.nwb: 20 issues
+2026-12-13 05:47:25,105 [    INFO] [55/88] mecp2_kd_animal_11_MeCP2 KD_11_11_03192025.nwb: 20 issues
+2026-12-13 05:47:26,178 [    INFO] [56/88] mecp2_oe_animal_405_MeCP2 OE_405_405_05292025.nwb: 18 issues
+2026-12-13 05:47:26,815 [    INFO] [57/88] mecp2_oe_animal_404_MeCP2 OE_404_404_06092025.nwb: 18 issues
+2026-12-13 05:47:28,551 [    INFO] [58/88] mecp2_controls_animal_105_Mecp2 Controls_105_105_05052025.nwb: 20 issues
+2026-12-13 05:47:31,205 [    INFO] [59/88] mecp2_oe_animal_407_MeCP2 OE_407_407_06062025.nwb: 18 issues
+2026-12-13 05:47:32,030 [    INFO] [60/88] mecp2_oe_animal_02_MeCP2 OE_02_02_04162024.nwb: 18 issues
+2026-12-13 05:47:34,234 [    INFO] [61/88] mecp2_kd_animal_12_MeCP2 KD_12_12_03202025.nwb: 20 issues
+2026-12-13 05:47:34,929 [    INFO] [62/88] mecp2_oe_animal_407_MeCP2 OE_407_407_06052025.nwb: 18 issues
+2026-12-13 05:47:35,354 [    INFO] [63/88] mecp2_oe_animal_03_MeCP2 OE_03_03_04112024.nwb: 18 issues
+2026-12-13 05:47:37,004 [    INFO] [64/88] mecp2_kd_animal_115_MeCP2 KD_115_115_05232025.nwb: 20 issues
+2026-12-13 05:47:38,363 [    INFO] [65/88] mecp2_controls_animal_103_Mecp2 Controls_103_103_05012025.nwb: 20 issues
+2026-12-13 05:47:39,065 [    INFO] [66/88] mecp2_oe_animal_406_MeCP2 OE_406_406_06062025.nwb: 18 issues
+2026-12-13 05:47:42,375 [    INFO] [67/88] mecp2_controls_animal_424_Mecp2 Controls_424_424_08222024.nwb: 20 issues
+2026-12-13 05:47:42,836 [    INFO] [68/88] mecp2_oe_animal_01_MeCP2 OE_01_01_04102024.nwb: 18 issues
+2026-12-13 05:47:44,569 [    INFO] [69/88] mecp2_oe_animal_403_MeCP2 OE_403_403_06082025.nwb: 18 issues
+2026-12-13 05:47:46,126 [    INFO] [70/88] mecp2_kd_animal_20030_MeCP2 KD_20030_m20030_Day2_Session1_SponWithAirPuff.nwb: 8 issues
+2026-12-13 05:47:46,666 [    INFO] [71/88] mecp2_kd_animal_20030_MeCP2 KD_20030_m20030_Day4_Session1.nwb: 18 issues
+2026-12-13 05:47:46,779 [    INFO] [72/88] mecp2_controls_animal_103_Mecp2 Controls_103_103_05022025.nwb: 20 issues
+2026-12-13 05:47:46,930 [    INFO] [73/88] mecp2_oe_animal_02_MeCP2 OE_02_02_04122024.nwb: 18 issues
+2026-12-13 05:47:50,020 [    INFO] [74/88] mecp2_oe_animal_03_MeCP2 OE_03_03_04102024.nwb: 18 issues
+2026-12-13 05:47:50,102 [    INFO] [75/88] mecp2_controls_animal_101_Mecp2 Controls_101_101_05012025.nwb: 20 issues
+2026-12-13 05:47:50,659 [    INFO] [76/88] mecp2_kd_animal_20042_MeCP2 KD_20042_m20042_Day4_Session1_SponOnly.nwb: 8 issues
+2026-12-13 05:47:54,079 [    INFO] [77/88] mecp2_controls_animal_02_Mecp2 Controls_02_02_10242024.nwb: 19 issues
+2026-12-13 05:47:55,027 [    INFO] [78/88] mecp2_oe_animal_405_MeCP2 OE_405_405_06062025.nwb: 18 issues
+2026-12-13 05:47:57,385 [    INFO] [79/88] mecp2_oe_animal_1_MeCP2 OE_1_01_04112024.nwb: 18 issues
+2026-12-13 05:47:57,475 [    INFO] [80/88] mecp2_oe_animal_403_MeCP2 OE_403_403_06092025.nwb: 18 issues
+2026-12-13 05:47:59,469 [    INFO] [81/88] mecp2_controls_animal_104_Mecp2 Controls_104_104_05022025.nwb: 20 issues
+2026-12-13 05:48:00,635 [    INFO] [82/88] mecp2_kd_animal_112_MeCP2 KD_112_112_05212025.nwb: 20 issues
+2026-12-13 05:48:01,558 [    INFO] [83/88] mecp2_kd_animal_115_MeCP2 KD_115_115_05212025.nwb: 20 issues
+2026-12-13 05:48:01,942 [    INFO] [84/88] mecp2_controls_animal_101_Mecp2 Controls_101_101_05022025.nwb: 20 issues
+2026-12-13 05:48:05,188 [    INFO] [85/88] mecp2_kd_animal_11_MeCP2 KD_11_11_03202025.nwb: 20 issues
+2026-12-13 05:48:06,318 [    INFO] [86/88] mecp2_kd_animal_102_MeCP2 KD_102_102_03112025.nwb: 20 issues
+2026-12-13 05:48:08,579 [    INFO] [87/88] mecp2_controls_animal_107_Mecp2 Controls_107_107_05082025.nwb: 20 issues
+2026-12-13 05:48:08,652 [    INFO] [88/88] mecp2_kd_animal_113_MeCP2 KD_113_113_05222025.nwb: 20 issues
+2026-12-13 05:48:09,932 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1733
+By severity:
+  ERROR: 420
+  WARNING: 1225
+  INFO: 88
+By validator:
+  nwbinspector: 1313
+  dandi: 264
+  pynwb: 156
+By standard:
+  N/A: 1313
+  DANDI-LAYOUT: 264
+  NWB: 156
+2026-12-13 05:48:09,933 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.45.52Z-3920.log
+2026-12-13 05:48:10,582 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.48.10Z-24483.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
