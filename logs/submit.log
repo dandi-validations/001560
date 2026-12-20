@@ -1,0 +1,289 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-20T12:57:20+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-20T12:57:20+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001560 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001560 --output ./derivatives bash './code/run.sh' '.' '001560' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001560/draft/dandiset.yaml?versionId=CdwZxyqFBmE2xxpPTvOGgGJ8j6Z.MvLQ'"...
+2026-12-20T12:57:20+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001560 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_02_Mecp2 Controls_02_02_11122024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_03_MeCP2 OE_03_03_04102024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_1_MeCP2 OE_1_01_04112024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_02_MeCP2 OE_02_02_04122024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_20030_MeCP2 KD_20030_m20030_Day1_Session1_SponWithAirPuff.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_112_MeCP2 KD_112_112_05232025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_22096_Mecp2 Controls_22096_m22096_Day2_Session1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_101_Mecp2 Controls_101_101_05012025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_106_Mecp2 Controls_106_106_05112025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_101_Mecp2 Controls_101_101_05022025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_107_Mecp2 Controls_107_107_05092025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_107_Mecp2 Controls_107_107_05082025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_11_MeCP2 KD_11_11_03272025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_20026_MeCP2 KD_20026_m20026_Day2_Session2_SponWithAirPuff.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_101_MeCP2 KD_101_101_03112025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_104_Mecp2 Controls_104_104_05012025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_11_MeCP2 KD_11_11_03202025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_20030_MeCP2 KD_20030_m20030_Day4_Session1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_01_Mecp2 Controls_01_01_11122024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_114_MeCP2 KD_114_114_05252025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_silver_MeCP2 KD_silver_silver_09292024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_02_Mecp2 Controls_02_02_10252024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_113_MeCP2 KD_113_113_05212025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_03_Mecp2 Controls_03_03_10242024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_407_MeCP2 OE_407_407_06062025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_101_MeCP2 KD_101_101_03132025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_105_Mecp2 Controls_105_105_05052025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_103_Mecp2 Controls_103_103_05022025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_12_MeCP2 KD_12_12_03262025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_403_MeCP2 OE_403_403_06092025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_01_MeCP2 OE_01_01_04102024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_115_MeCP2 KD_115_115_05212025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_101_Mecp2 Controls_101_101_04302025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_03_Mecp2 Controls_03_03_10252024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_102_MeCP2 KD_102_102_03112025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_106_Mecp2 Controls_106_106_05092025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_405_MeCP2 OE_405_405_06052025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_01_MeCP2 OE_01_01_04112024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_404_MeCP2 OE_404_404_06082025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_113_MeCP2 KD_113_113_05232025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_112_MeCP2 KD_112_112_05212025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_11_MeCP2 KD_11_11_03192025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_102_Mecp2 Controls_102_102_05012025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_424_Mecp2 Controls_424_424_08222024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_12_MeCP2 KD_12_12_03192025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_107_Mecp2 Controls_107_107_05072025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_113_MeCP2 KD_113_113_05222025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_405_MeCP2 OE_405_405_05292025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_407_MeCP2 OE_407_407_06052025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_403_MeCP2 OE_403_403_06082025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_1_MeCP2 OE_1_01_04102024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_105_Mecp2 Controls_105_105_05012025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_105_Mecp2 Controls_105_105_05022025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_406_MeCP2 OE_406_406_05292025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_101_MeCP2 KD_101_101_03122025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_103_Mecp2 Controls_103_103_05012025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_silver_MeCP2 KD_silver_silver_09272024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_22096_Mecp2 Controls_22096_m22096_Day1_Session1.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_403_MeCP2 OE_403_403_06102025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_102_Mecp2 Controls_102_102_04302025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_112_MeCP2 KD_112_112_05222025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_404_MeCP2 OE_404_404_06092025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_112_MeCP2 KD_112_112_05252025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_106_Mecp2 Controls_106_106_05072025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_115_MeCP2 KD_115_115_05222025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_20030_MeCP2 KD_20030_m20030_Day2_Session1_SponWithAirPuff.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_104_Mecp2 Controls_104_104_04302025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_20026_MeCP2 KD_20026_m20026_Day3_Session1_SponWithAirPuff.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_405_MeCP2 OE_405_405_06062025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_12_MeCP2 KD_12_12_03202025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_115_MeCP2 KD_115_115_05232025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_20042_MeCP2 KD_20042_m20042_Day4_Session1_SponOnly.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_102_MeCP2 KD_102_102_03122025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_407_MeCP2 OE_407_407_05302025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_404_MeCP2 OE_404_404_06102025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_02_Mecp2 Controls_02_02_10242024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_02_MeCP2 OE_02_02_04162024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_406_MeCP2 OE_406_406_06062025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_102_MeCP2 KD_102_102_03132025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_114_MeCP2 KD_114_114_05232025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_01_Mecp2 Controls_01_01_10252024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_114_MeCP2 KD_114_114_05222025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_104_Mecp2 Controls_104_104_05022025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_424_Mecp2 Controls_424_424_08262024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_03_Mecp2 Controls_03_03_11112024.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_kd_animal_114_MeCP2 KD_114_114_05212025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_controls_animal_103_Mecp2 Controls_103_103_04302025.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001560/mecp2_oe_animal_03_MeCP2 OE_03_03_04112024.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 88)
+Registered 88 of 88 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001560 (--missing-file-content=stream, -J 8) ===
+2026-12-20 12:57:28,175 [    INFO] Validating 88 files
+2026-12-20 12:57:39,372 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:39,432 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:39,559 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:40,094 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:40,156 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:40,389 [    INFO] [1/88] mecp2_kd_animal_20042_MeCP2 KD_20042_m20042_Day4_Session1_SponOnly.nwb: 8 issues
+2026-12-20 12:57:40,436 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:40,657 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:40,936 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:43,134 [    INFO] [2/88] mecp2_oe_animal_407_MeCP2 OE_407_407_05302025.nwb: 18 issues
+2026-12-20 12:57:44,714 [    INFO] [3/88] mecp2_controls_animal_424_Mecp2 Controls_424_424_08222024.nwb: 20 issues
+2026-12-20 12:57:45,529 [    INFO] [4/88] mecp2_oe_animal_404_MeCP2 OE_404_404_06092025.nwb: 18 issues
+2026-12-20 12:57:45,718 [    INFO] [5/88] mecp2_kd_animal_113_MeCP2 KD_113_113_05232025.nwb: 20 issues
+2026-12-20 12:57:45,861 [    INFO] [6/88] mecp2_controls_animal_103_Mecp2 Controls_103_103_05012025.nwb: 20 issues
+2026-12-20 12:57:45,978 [    INFO] [7/88] mecp2_oe_animal_404_MeCP2 OE_404_404_06102025.nwb: 18 issues
+2026-12-20 12:57:46,620 [    INFO] [8/88] mecp2_controls_animal_03_Mecp2 Controls_03_03_10242024.nwb: 20 issues
+2026-12-20 12:57:48,443 [    INFO] [9/88] mecp2_kd_animal_12_MeCP2 KD_12_12_03192025.nwb: 20 issues
+2026-12-20 12:57:52,982 [    INFO] [10/88] mecp2_kd_animal_114_MeCP2 KD_114_114_05212025.nwb: 20 issues
+2026-12-20 12:57:53,388 [    INFO] [11/88] mecp2_oe_animal_01_MeCP2 OE_01_01_04112024.nwb: 18 issues
+2026-12-20 12:57:53,496 [    INFO] [12/88] mecp2_kd_animal_101_MeCP2 KD_101_101_03132025.nwb: 20 issues
+2026-12-20 12:57:53,763 [    INFO] [13/88] mecp2_controls_animal_01_Mecp2 Controls_01_01_11122024.nwb: 19 issues
+2026-12-20 12:57:54,275 [    INFO] [14/88] mecp2_controls_animal_107_Mecp2 Controls_107_107_05082025.nwb: 20 issues
+2026-12-20 12:57:54,525 [    INFO] [15/88] mecp2_kd_animal_101_MeCP2 KD_101_101_03122025.nwb: 20 issues
+2026-12-20 12:57:54,593 [    INFO] [16/88] mecp2_kd_animal_11_MeCP2 KD_11_11_03202025.nwb: 20 issues
+2026-12-20 12:57:56,487 [    INFO] [17/88] mecp2_kd_animal_11_MeCP2 KD_11_11_03272025.nwb: 20 issues
+2026-12-20 12:57:58,971 [    INFO] [18/88] mecp2_kd_animal_20030_MeCP2 KD_20030_m20030_Day1_Session1_SponWithAirPuff.nwb: 8 issues
+2026-12-20 12:58:01,558 [    INFO] [19/88] mecp2_oe_animal_03_MeCP2 OE_03_03_04102024.nwb: 18 issues
+2026-12-20 12:58:01,613 [    INFO] [20/88] mecp2_controls_animal_03_Mecp2 Controls_03_03_11112024.nwb: 20 issues
+2026-12-20 12:58:01,834 [    INFO] [21/88] mecp2_controls_animal_02_Mecp2 Controls_02_02_11122024.nwb: 19 issues
+2026-12-20 12:58:02,074 [    INFO] [22/88] mecp2_controls_animal_106_Mecp2 Controls_106_106_05072025.nwb: 20 issues
+2026-12-20 12:58:02,089 [    INFO] [23/88] mecp2_oe_animal_02_MeCP2 OE_02_02_04122024.nwb: 18 issues
+2026-12-20 12:58:02,248 [    INFO] [24/88] mecp2_kd_animal_102_MeCP2 KD_102_102_03112025.nwb: 20 issues
+2026-12-20 12:58:02,747 [    INFO] [25/88] mecp2_kd_animal_101_MeCP2 KD_101_101_03112025.nwb: 20 issues
+2026-12-20 12:58:06,710 [    INFO] [26/88] mecp2_oe_animal_407_MeCP2 OE_407_407_06062025.nwb: 18 issues
+2026-12-20 12:58:09,611 [    INFO] [27/88] mecp2_oe_animal_1_MeCP2 OE_1_01_04112024.nwb: 18 issues
+2026-12-20 12:58:10,013 [    INFO] [28/88] mecp2_controls_animal_102_Mecp2 Controls_102_102_05012025.nwb: 20 issues
+2026-12-20 12:58:10,211 [    INFO] [29/88] mecp2_kd_animal_112_MeCP2 KD_112_112_05222025.nwb: 20 issues
+2026-12-20 12:58:10,452 [    INFO] [30/88] mecp2_kd_animal_113_MeCP2 KD_113_113_05222025.nwb: 20 issues
+2026-12-20 12:58:10,499 [    INFO] [31/88] mecp2_controls_animal_02_Mecp2 Controls_02_02_10242024.nwb: 19 issues
+2026-12-20 12:58:10,672 [    INFO] [32/88] mecp2_kd_animal_112_MeCP2 KD_112_112_05232025.nwb: 20 issues
+2026-12-20 12:58:11,185 [    INFO] [33/88] mecp2_kd_animal_102_MeCP2 KD_102_102_03122025.nwb: 20 issues
+2026-12-20 12:58:13,312 [    INFO] [34/88] mecp2_controls_animal_22096_Mecp2 Controls_22096_m22096_Day1_Session1.nwb: 8 issues
+2026-12-20 12:58:14,696 [    INFO] [35/88] mecp2_kd_animal_112_MeCP2 KD_112_112_05212025.nwb: 20 issues
+2026-12-20 12:58:18,328 [    INFO] [36/88] mecp2_controls_animal_102_Mecp2 Controls_102_102_04302025.nwb: 20 issues
+2026-12-20 12:58:18,471 [    INFO] [37/88] mecp2_kd_animal_115_MeCP2 KD_115_115_05222025.nwb: 20 issues
+2026-12-20 12:58:18,589 [    INFO] [38/88] mecp2_controls_animal_01_Mecp2 Controls_01_01_10252024.nwb: 19 issues
+2026-12-20 12:58:18,835 [    INFO] [39/88] mecp2_oe_animal_406_MeCP2 OE_406_406_06062025.nwb: 18 issues
+2026-12-20 12:58:19,354 [    INFO] [40/88] mecp2_kd_animal_20026_MeCP2 KD_20026_m20026_Day2_Session2_SponWithAirPuff.nwb: 18 issues
+2026-12-20 12:58:20,355 [    INFO] [41/88] mecp2_oe_animal_01_MeCP2 OE_01_01_04102024.nwb: 18 issues
+2026-12-20 12:58:20,807 [    INFO] [42/88] mecp2_kd_animal_20026_MeCP2 KD_20026_m20026_Day3_Session1_SponWithAirPuff.nwb: 18 issues
+2026-12-20 12:58:22,328 [    INFO] [43/88] mecp2_controls_animal_101_Mecp2 Controls_101_101_05022025.nwb: 20 issues
+2026-12-20 12:58:26,185 [    INFO] [44/88] mecp2_kd_animal_11_MeCP2 KD_11_11_03192025.nwb: 20 issues
+2026-12-20 12:58:28,218 [    INFO] [45/88] mecp2_oe_animal_404_MeCP2 OE_404_404_06082025.nwb: 18 issues
+2026-12-20 12:58:28,985 [    INFO] [46/88] mecp2_kd_animal_silver_MeCP2 KD_silver_silver_09272024.nwb: 20 issues
+2026-12-20 12:58:29,100 [    INFO] [47/88] mecp2_kd_animal_20030_MeCP2 KD_20030_m20030_Day4_Session1.nwb: 18 issues
+2026-12-20 12:58:29,434 [    INFO] [48/88] mecp2_oe_animal_03_MeCP2 OE_03_03_04112024.nwb: 18 issues
+2026-12-20 12:58:29,478 [    INFO] [49/88] mecp2_kd_animal_102_MeCP2 KD_102_102_03132025.nwb: 20 issues
+2026-12-20 12:58:29,535 [    INFO] [50/88] mecp2_kd_animal_115_MeCP2 KD_115_115_05232025.nwb: 20 issues
+2026-12-20 12:58:29,555 [    INFO] [51/88] mecp2_controls_animal_104_Mecp2 Controls_104_104_04302025.nwb: 20 issues
+2026-12-20 12:58:32,377 [    INFO] [52/88] mecp2_kd_animal_20030_MeCP2 KD_20030_m20030_Day2_Session1_SponWithAirPuff.nwb: 8 issues
+2026-12-20 12:58:34,966 [    INFO] [53/88] mecp2_controls_animal_107_Mecp2 Controls_107_107_05072025.nwb: 20 issues
+2026-12-20 12:58:36,704 [    INFO] [54/88] mecp2_controls_animal_104_Mecp2 Controls_104_104_05022025.nwb: 20 issues
+2026-12-20 12:58:36,886 [    INFO] [55/88] mecp2_kd_animal_113_MeCP2 KD_113_113_05212025.nwb: 20 issues
+2026-12-20 12:58:36,992 [    INFO] [56/88] mecp2_controls_animal_105_Mecp2 Controls_105_105_05052025.nwb: 20 issues
+2026-12-20 12:58:37,089 [    INFO] [57/88] mecp2_kd_animal_114_MeCP2 KD_114_114_05222025.nwb: 20 issues
+2026-12-20 12:58:37,453 [    INFO] [58/88] mecp2_kd_animal_12_MeCP2 KD_12_12_03262025.nwb: 20 issues
+2026-12-20 12:58:37,857 [    INFO] [59/88] mecp2_controls_animal_106_Mecp2 Controls_106_106_05092025.nwb: 20 issues
+2026-12-20 12:58:40,602 [    INFO] [60/88] mecp2_kd_animal_115_MeCP2 KD_115_115_05212025.nwb: 20 issues
+2026-12-20 12:58:43,221 [    INFO] [61/88] mecp2_controls_animal_104_Mecp2 Controls_104_104_05012025.nwb: 20 issues
+2026-12-20 12:58:44,286 [    INFO] [62/88] mecp2_oe_animal_403_MeCP2 OE_403_403_06102025.nwb: 18 issues
+2026-12-20 12:58:45,151 [    INFO] [63/88] mecp2_controls_animal_03_Mecp2 Controls_03_03_10252024.nwb: 20 issues
+2026-12-20 12:58:45,239 [    INFO] [64/88] mecp2_controls_animal_105_Mecp2 Controls_105_105_05022025.nwb: 20 issues
+2026-12-20 12:58:45,348 [    INFO] [65/88] mecp2_controls_animal_02_Mecp2 Controls_02_02_10252024.nwb: 19 issues
+2026-12-20 12:58:45,348 [    INFO] [66/88] mecp2_oe_animal_405_MeCP2 OE_405_405_06062025.nwb: 18 issues
+2026-12-20 12:58:45,959 [    INFO] [67/88] mecp2_controls_animal_101_Mecp2 Controls_101_101_05012025.nwb: 20 issues
+2026-12-20 12:58:46,915 [    INFO] [68/88] mecp2_controls_animal_22096_Mecp2 Controls_22096_m22096_Day2_Session1.nwb: 8 issues
+2026-12-20 12:58:48,447 [    INFO] [69/88] mecp2_kd_animal_12_MeCP2 KD_12_12_03202025.nwb: 20 issues
+2026-12-20 12:58:50,707 [    INFO] [70/88] mecp2_oe_animal_406_MeCP2 OE_406_406_05292025.nwb: 18 issues
+2026-12-20 12:58:51,401 [    INFO] [71/88] mecp2_controls_animal_106_Mecp2 Controls_106_106_05112025.nwb: 20 issues
+2026-12-20 12:58:51,597 [    INFO] [72/88] mecp2_oe_animal_405_MeCP2 OE_405_405_05292025.nwb: 18 issues
+2026-12-20 12:58:52,836 [    INFO] [73/88] mecp2_oe_animal_403_MeCP2 OE_403_403_06092025.nwb: 18 issues
+2026-12-20 12:58:53,245 [    INFO] [74/88] mecp2_oe_animal_407_MeCP2 OE_407_407_06052025.nwb: 18 issues
+2026-12-20 12:58:53,393 [    INFO] [75/88] mecp2_controls_animal_101_Mecp2 Controls_101_101_04302025.nwb: 20 issues
+2026-12-20 12:58:54,660 [    INFO] [76/88] mecp2_kd_animal_114_MeCP2 KD_114_114_05232025.nwb: 20 issues
+2026-12-20 12:58:55,935 [    INFO] [77/88] mecp2_oe_animal_405_MeCP2 OE_405_405_06052025.nwb: 18 issues
+2026-12-20 12:58:59,449 [    INFO] [78/88] mecp2_controls_animal_105_Mecp2 Controls_105_105_05012025.nwb: 20 issues
+2026-12-20 12:58:59,852 [    INFO] [79/88] mecp2_controls_animal_103_Mecp2 Controls_103_103_05022025.nwb: 20 issues
+2026-12-20 12:59:00,845 [    INFO] [80/88] mecp2_oe_animal_1_MeCP2 OE_1_01_04102024.nwb: 18 issues
+2026-12-20 12:59:01,168 [    INFO] [81/88] mecp2_kd_animal_112_MeCP2 KD_112_112_05252025.nwb: 20 issues
+2026-12-20 12:59:01,810 [    INFO] [82/88] mecp2_kd_animal_silver_MeCP2 KD_silver_silver_09292024.nwb: 20 issues
+2026-12-20 12:59:01,814 [    INFO] [83/88] mecp2_controls_animal_424_Mecp2 Controls_424_424_08262024.nwb: 20 issues
+2026-12-20 12:59:03,370 [    INFO] [84/88] mecp2_controls_animal_103_Mecp2 Controls_103_103_04302025.nwb: 20 issues
+2026-12-20 12:59:03,695 [    INFO] [85/88] mecp2_kd_animal_114_MeCP2 KD_114_114_05252025.nwb: 20 issues
+2026-12-20 12:59:07,153 [    INFO] [86/88] mecp2_controls_animal_107_Mecp2 Controls_107_107_05092025.nwb: 20 issues
+2026-12-20 12:59:07,212 [    INFO] [87/88] mecp2_oe_animal_02_MeCP2 OE_02_02_04162024.nwb: 18 issues
+2026-12-20 12:59:07,733 [    INFO] [88/88] mecp2_oe_animal_403_MeCP2 OE_403_403_06082025.nwb: 18 issues
+2026-12-20 12:59:09,172 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1733
+By severity:
+  ERROR: 420
+  WARNING: 1225
+  INFO: 88
+By validator:
+  nwbinspector: 1313
+  dandi: 264
+  pynwb: 156
+By standard:
+  N/A: 1313
+  DANDI-LAYOUT: 264
+  NWB: 156
+2026-12-20 12:59:09,174 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.57.26Z-3815.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-20 12:59:09,959 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.59.09Z-24334.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001560/001560/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001560/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-20T12:59:14+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001560 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001560 --output ./derivatives bash './code/run.sh' '.' '001560' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001560/draft/dandiset.yaml?versionId=CdwZxyqFBmE2xxpPTvOGgGJ8j6Z.MvLQ'
+Log files location: ./logs/duct_
+Wall Clock Time: 113.699 sec
+Memory Peak Usage (RSS): 5.1 GB
+Memory Average Usage (RSS): 3.5 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 187.5 GB
+Memory Peak Percentage: 29.50%
+Memory Average Percentage: 20.11%
+CPU Peak Usage: 553.10%
+Average CPU Usage: 215.67%
+
